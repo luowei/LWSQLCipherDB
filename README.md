@@ -1,5 +1,12 @@
 # LWSQLCipherDB
 
+
+## graphify Knowledge Graph
+
+- Interactive graph: https://luowei.github.io/LWSQLCipherDB/
+- Report: https://luowei.github.io/LWSQLCipherDB/GRAPH_REPORT.md
+- Graph data: https://luowei.github.io/LWSQLCipherDB/graph.json
+
 [![CI Status](https://img.shields.io/travis/luowei/LWSQLCipherDB.svg?style=flat)](https://travis-ci.org/luowei/LWSQLCipherDB)
 [![Version](https://img.shields.io/cocoapods/v/LWSQLCipherDB.svg?style=flat)](https://cocoapods.org/pods/LWSQLCipherDB)
 [![License](https://img.shields.io/cocoapods/l/LWSQLCipherDB.svg?style=flat)](https://cocoapods.org/pods/LWSQLCipherDB)
